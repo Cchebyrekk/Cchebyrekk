@@ -1,5 +1,7 @@
 # Hi, I'm Cheb
 
+English · [Русский](#русский)
+
 I'm a software engineering student building **local AI agents** and **VR tools for everyday computing**. I use AI coding assistants to prototype features, then check how they behave with automated tests and hands-on experiments.
 
 I'm open to paid internships, part-time roles and freelance projects in AI-assisted development, automation and rapid prototyping.
@@ -31,3 +33,19 @@ A personal film journal with reviews, poster uploads and searchable lists. The t
 **Python · Flask · SQLite · Jinja · pytest**
 
 [Application tests](https://github.com/Cchebyrekk/homework/blob/main/tests/test_app.py)
+
+---
+
+## Русский
+
+[English](#hi-im-cheb)
+
+Привет, я Cheb. Учусь на программной инженерии, создаю локальных ИИ-агентов и разрабатываю инструменты для работы в VR. Использую ИИ при создании прототипов и проверяю результат с помощью автоматических тестов и практических экспериментов.
+
+Рассматриваю оплачиваемые стажировки, частичную занятость и фриланс в разработке с помощью ИИ, автоматизации и быстром прототипировании.
+
+### Избранные проекты
+
+- **[WoRkSpace](https://github.com/Cchebyrekk/WoRkSpace#русский)** — рабочий стол Windows в Meta Quest. В проекте исследую, как сохранить читаемость текста и сократить задержку передачи кадров. [Результаты замеров](https://github.com/Cchebyrekk/WoRkSpace/blob/main/docs/game_quality.md)
+- **[YuiSoul](https://github.com/Cchebyrekk/YuiSoul#русский)** — локальный голосовой собеседник с долговременной памятью. Отдельно проверяю поиск фактов и поведение модели в диалоге. [Сценарии проверок](https://github.com/Cchebyrekk/YuiSoul/blob/main/evals/scenarios.yaml)
+- **[Movie Tracker](https://github.com/Cchebyrekk/homework)** — учебный проект на Flask и SQLite. Ведёт личный дневник фильмов с отзывами и постерами. [Тесты разграничения доступа](https://github.com/Cchebyrekk/homework/blob/main/tests/test_app.py)
